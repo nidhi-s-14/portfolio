@@ -1,11 +1,13 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Silkscreen:wght@400;700&display=swap");
 @import "tailwindcss";
 
 :root {
-  font-family: Georgia, "Times New Roman", serif;
-  color: #1f1a17;
+  font-family: "IBM Plex Sans", sans-serif;
+  color: #dce8ff;
   background:
-    radial-gradient(circle at top, rgba(219, 180, 132, 0.45), transparent 35%),
-    linear-gradient(180deg, #f8efe4 0%, #f2dfc7 100%);
+    radial-gradient(circle at top left, rgba(40, 107, 255, 0.22), transparent 26%),
+    radial-gradient(circle at bottom right, rgba(0, 255, 214, 0.14), transparent 20%),
+    linear-gradient(180deg, #07111f 0%, #030814 100%);
   line-height: 1.5;
   font-weight: 400;
   font-synthesis: none;
@@ -18,6 +20,7 @@ body {
   margin: 0;
   min-width: 320px;
   min-height: 100vh;
+  background: transparent;
 }
 
 #root {
